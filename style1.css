@@ -1,0 +1,257 @@
+/* Navigation bar section */
+.navbar{
+    background-color: purple;
+    padding: 0 !important;
+}
+#KI{
+    position: sticky;
+    top: 0;
+    z-index: -10PX;
+}
+.navbar-brand img{
+    height: 50px;
+    padding-left: 20px;  
+}
+.navbar-nav li{
+    padding: 0,2px;
+}
+.nav-link{
+    color: white !important;
+    text-align: right;
+    justify-content: right;
+}
+/* End of navigation bar */
+
+
+#NNN{
+    background-color: purple;
+    padding: 5%;
+}
+#NNN .row{
+    color: aliceblue;
+
+}
+#A{
+    padding-top: 70PX;
+}
+
+#NNN p{
+    padding-top: 5px;
+
+}
+#NNN img{
+    width: 100%;
+}
+#SAM{
+    padding: 80px 0;
+
+}
+#DAN{
+    text-align: center;
+}
+#DAN::before{
+    content: "";
+    background-color: purple;
+    width: 200px;
+    height: 5px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transform: translateY(65px);
+    position: sticky;
+
+}
+#DAN::after{
+    content: "";
+    background-color: purple;
+    width: 50px;
+    height: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transform: translateY(9px);
+    position: sticky;
+    margin-bottom: 40px;
+
+}
+#SAM img{
+    height: 200px;
+    width: 200px;
+    margin-top: 20px;
+    
+}
+#SAM h3{
+    text-align: center;
+    padding-top: 15px;
+
+}
+#SAM P{
+    text-align: center;
+}
+#btn1{
+    background-color: rgb(170, 14, 170);
+    border-radius: 80px;
+    color: white;
+    padding: 8px 25px;
+}
+#RAN{
+        height: 500PX;
+        background-color: rgb(255, 252, 252);
+
+}
+#Img{ 
+    width: 45px !important;
+
+}
+#lele{
+    height: 300px;
+    width: 450px;
+}
+#ME{
+    text-align: center;
+}
+#ME::before{
+    content: "";
+    background-color: purple;
+    width: 200px;
+    height: 5px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transform: translateY(65px);
+    position: sticky;
+
+}
+#ME::after{
+    content: "";
+    background-color: purple;
+    width: 50px;
+    height: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transform: translateY(9px);
+    position: sticky;
+    margin-bottom: 40px;
+
+}
+.list-group{
+    padding: 50px 40px;
+
+}
+#Q{
+    text-align: center;
+}
+#Q::before{
+    content: "";
+    background-color: purple;
+    width: 200px;
+    height: 5px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transform: translateY(65px);
+    position: sticky;
+
+}
+#Q::after{
+    content: "";
+    background-color: purple;
+    width: 70px;
+    height: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transform: translateY(9px);
+    position: sticky; 
+    margin-bottom: 40px;
+
+}
+#MAQ p{
+    text-align: center;
+
+}
+
+#MAQ img{
+     height: 70px;
+    width: 60px;
+    border-radius: 65px;
+    margin-left: 150px;
+}
+#WEN{
+    background-color: rgb(243, 238, 238);
+    padding: 100px opx;
+}
+#WEN h1{
+    text-align: center;
+    padding:100px 150px;
+}
+.fa{
+padding: 12px;
+
+
+}
+.fa:hover{
+    transform: translateY(-10px);
+
+}
+#t{
+   display: inline;
+}
+#z{
+   display: inline;
+}
+#x{
+    margin-top: 200px;
+    margin-bottom: 200px;
+
+}
+#WE{
+    border-left: 2px solid purple;
+    
+}
+#L{
+    border-left:2PX solid purple ;
+}
+#DEN{
+    margin-top: 20PX;
+}
+#IS{
+    margin-top:20PX ;
+}
+#facebook{
+    background-color: rgb(81, 81, 217);
+    height: 45px;
+    width: 45px;
+    color: white;
+    border-radius: 70px;
+    transition: 0.5s;
+    font-size: 35px;
+    
+}
+.merci{
+    margin-bottom: 5%;
+}
+#linkedin{
+    background-color: rgb(147, 147, 245);
+    height: 45px;
+    width: 45px;
+    color: white;
+    border-radius: 70px;
+    transition: 0.5s;
+    font-size: 30px;
+
+}
+#instagram{
+    background-color: rgb(254, 240, 240);
+    height: 45px;
+    width: 45px;
+    color: rgb(240, 146, 207);
+    border-radius: 70px;
+    transition: 0.5s;
+    font-size: 30px;
+}
+
+
+
+
